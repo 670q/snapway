@@ -1,0 +1,5 @@
+export const supabaseConfig = {
+  url: 'https://frqkhafxfacrijoihefr.supabase.co',
+  anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZycWtoYWZ4ZmFjcmlqb2loZWZyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTU0MzE5OTksImV4cCI6MjA3MTAwNzk5OX0.WjfTn-aSdUim58jbvRgvI8IxKmsoo89t3QbGE6VP7aw',
+  serviceRoleKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZycWtoYWZ4ZmFjcmlqb2loZWZyIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1NTQzMTk5OSwiZXhwIjoyMDcxMDA3OTk5fQ.oN-VMJIk9BicbPm6_eldmej9s6KlkbDqDFqDL2BebIY'
+};
